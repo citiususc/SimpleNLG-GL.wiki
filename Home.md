@@ -13,3 +13,5 @@ SimpleNLG-gl encárgase de:
 * Lexicon / sistema de morfoloxía: calcula as formas conxugadas (realización morfolóxica).
 * Realiser: xera textos de forma sintáctica.
 * Microplanning: de momento só agregación simple.
+
+→ Nesta versión de SimpleNLG-GL non está implementada a adaptación do XMLRealiser para galego.
