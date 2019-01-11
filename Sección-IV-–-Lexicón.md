@@ -1,4 +1,4 @@
-De igual forma que outros sistemas de procesamento de linguaxe natural, SimpleNLG-gl necesita información sobre as palabras. Esta información é proporcionada por un lexicón. Nesta libraría utilizamos como lexicón o dicionario en galego proporcionado polo proxecto FreeLing [1]  baixo unha [licenza LGPLLR](https://github.com/TALP-UPC/FreeLing/blob/master/COPYING). Accédese ao lexicón a través de:
+De igual forma que outros sistemas de procesamento de linguaxe natural, SimpleNLG-gl necesita información sobre as palabras. Esta información é proporcionada por un lexicón. Nesta libraría utilizamos como lexicón o dicionario en galego proporcionado polo proxecto FreeLing [1] baixo unha [licenza LGPLLR](https://github.com/TALP-UPC/FreeLing/blob/master/COPYING). Accédese ao lexicón a través de:
         
        Lexicon lexicon = new XMLLexicon();
 
